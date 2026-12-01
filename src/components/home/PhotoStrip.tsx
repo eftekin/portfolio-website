@@ -184,7 +184,7 @@ export function PhotoStrip({ photos }: { photos: Photo[] }) {
         onClick={(event) => {
           if (event.target === dialogRef.current) close();
         }}
-        className="fixed inset-0 m-0 hidden h-full max-h-none w-full max-w-none overflow-auto bg-transparent p-8 open:flex phone:p-4 backdrop:bg-[oklch(0.2_0.012_80_/_0.82)]"
+        className="fixed inset-0 m-0 hidden h-full max-h-none w-full max-w-none overflow-auto bg-transparent p-8 open:flex phone:p-4 backdrop:bg-[rgb(23_23_23_/_0.82)]"
       >
         {index !== null && (
           <LightboxFigure
