@@ -192,7 +192,7 @@ export const PROJECTS: Project[] = [
     stack: "FastAPI, Postgres",
     action: "live",
     href: "https://halicexamgenius.app",
-    preview: { src: "/examgeniuspro.mp4", width: 800, height: 406 },
+    preview: { src: "/examgeniuspro.mp4", width: 800, height: 450 },
   },
   {
     name: "IoT Pitwall",
@@ -208,6 +208,7 @@ export const PROJECTS: Project[] = [
     stack: "Go, CLI",
     action: "code",
     href: "https://github.com/eftekin/homebrew-since17",
+    preview: { src: "/since17.mp4", width: 800, height: 450 },
   },
   {
     name: "Floratrix",
