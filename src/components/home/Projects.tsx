@@ -134,7 +134,7 @@ export function Projects() {
       {preview?.project.preview && (
         <div
           aria-hidden
-          className="pointer-events-none fixed z-40 w-[340px] bg-paper-placeholder shadow-[0_18px_40px_oklch(0.2_0.012_80_/_0.18)]"
+          className="pointer-events-none fixed z-40 w-[340px] bg-paper-placeholder shadow-[0_18px_40px_rgb(23_23_23_/_0.18)]"
           style={{ left: preview.left, top: preview.top }}
         >
           <video

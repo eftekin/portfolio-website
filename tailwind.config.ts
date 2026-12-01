@@ -9,17 +9,17 @@ export default {
     extend: {
       colors: {
         paper: {
-          DEFAULT: "oklch(0.964 0.006 95)",
-          ink: "oklch(0.2 0.012 80)",
-          dim: "oklch(0.5 0.015 80)",
-          label: "oklch(0.54 0.015 80)",
-          muted: "oklch(0.46 0.015 80)",
-          season: "oklch(0.6 0.015 80)",
-          action: "oklch(0.52 0.015 80)",
-          accent: "oklch(0.5 0.19 305)",
-          hairline: "oklch(0.2 0.012 80 / 0.14)",
-          underline: "oklch(0.2 0.012 80 / 0.28)",
-          placeholder: "oklch(0.925 0.008 95)",
+          DEFAULT: "#fafafa",
+          ink: "#171717",
+          dim: "#737373",
+          label: "#737373",
+          muted: "#525252",
+          season: "#8a8a8a",
+          action: "#737373",
+          accent: "#b91c1c",
+          hairline: "rgb(23 23 23 / 0.14)",
+          underline: "rgb(23 23 23 / 0.28)",
+          placeholder: "#ededed",
         },
       },
       screens: {
@@ -27,8 +27,8 @@ export default {
         phone: { raw: "(max-width: 520px)" },
       },
       fontFamily: {
-        display: ["var(--font-space-grotesk)", "Helvetica Neue", "sans-serif"],
-        mono: ["var(--font-jetbrains-mono)", "monospace"],
+        display: ["var(--font-plex-sans)", "Helvetica Neue", "sans-serif"],
+        mono: ["var(--font-plex-mono)", "monospace"],
       },
       transitionDuration: {
         240: "240ms",
