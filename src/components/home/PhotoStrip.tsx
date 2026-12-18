@@ -148,7 +148,7 @@ export function PhotoStrip({ photos }: { photos: Photo[] }) {
             onPointerDown={() => warmNow(i)}
           >
             <Image
-              src={photo.src}
+              src={`/thumbs${photo.src}`}
               alt={photo.alt}
               fill
               sizes="112px"

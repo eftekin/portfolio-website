@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // photos are pre-sized in public/ and public/thumbs/, so skip Vercel image optimization
+  images: { unoptimized: true },
   compiler: {
     removeConsole: process.env.NODE_ENV === "production",
   },
